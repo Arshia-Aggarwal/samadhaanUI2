@@ -9,13 +9,13 @@ const Flexbox = ({ department, name, number, id }) => {
         <div class="container-fluid">
           <div class="row">
             <div class="col-sm">
-              <h4>NAME</h4>
+              <h4>{name}</h4>
             </div>
             <div class="col-sm">
               <h4>ADDRESS</h4>
             </div>
             <div class="col-sm ">
-              <h4>PHONE NUMBER</h4>
+              <h4>{number}</h4>
             </div>
           </div>
         </div>
@@ -23,22 +23,14 @@ const Flexbox = ({ department, name, number, id }) => {
       <div class="container-fluid">
         <div class="row">
           <div class="col-3 column">
-            <h5>Department</h5>
+            <h5>{department}</h5>
             <hr />
             <h5> Date</h5>
           </div>
           <div class="col">
             <div className="data">
               <h6>
-                {" "}
-                Department={department}
-                <br />
-                Name={name}
-                <br />
-                Complaint Number={number}
-                <br />
-                ID={id}
-                <br />
+                Complaint
                 <a href="https://www.instagram.com"> The file attachment:</a>
               </h6>
             </div>

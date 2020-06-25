@@ -11,6 +11,15 @@ import "./FlexboxList.css";
 import { dataarray } from "./dataarray";
 
 const FlexboxList = ({ dataarray }) => {
+  const array = dataarray.map((user, i) => {
+    return (
+      <Flexbox
+        name={dataarray[i].name}
+        department={dataarray[i].department}
+        number={dataarray[i].number}
+      />
+    );
+  });
   return (
     <div>
       <div class="container-fluid">
@@ -43,38 +52,7 @@ const FlexboxList = ({ dataarray }) => {
             <FontAwesomeIcon className="fa" icon={faTimes} />
             <br />
           </div>
-          <div class="col flexlist">
-            <Flexbox
-              id={dataarray[0].id}
-              name={dataarray[0].name}
-              department={dataarray[0].department}
-              number={dataarray[0].number}
-            />
-            <Flexbox
-              id={dataarray[1].id}
-              name={dataarray[1].name}
-              department={dataarray[1].department}
-              number={dataarray[1].number}
-            />
-            <Flexbox
-              id={dataarray[2].id}
-              name={dataarray[2].name}
-              department={dataarray[2].department}
-              number={dataarray[2].number}
-            />
-            <Flexbox
-              id={dataarray[3].id}
-              name={dataarray[3].name}
-              department={dataarray[3].department}
-              number={dataarray[3].number}
-            />
-            <Flexbox
-              id={dataarray[4].id}
-              name={dataarray[4].name}
-              department={dataarray[4].department}
-              number={dataarray[4].number}
-            />
-          </div>
+          <div class="col flexlist">{array}</div>
         </div>
       </div>
     </div>
