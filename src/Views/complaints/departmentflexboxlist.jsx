@@ -6,17 +6,21 @@ import { faList } from "@fortawesome/free-solid-svg-icons";
 import { faTimes } from "@fortawesome/free-solid-svg-icons";
 import { faCog } from "@fortawesome/free-solid-svg-icons";
 // --------------------------------------------------------
-import Flexbox from "./Flexbox";
-import "./FlexboxList.css";
+import Flexbox from "./flexbox";
+import "./flexboxlist.css";
 import { dataarray } from "./dataarray";
+import { departmentselected } from "./departmentselected";
 
-const FlexboxList = ({ dataarray }) => {
+const departmentflexboxlist = ({ dataarray, departmentselected }) => {
   const array = dataarray.map((user, i) => {
+      if({dataarray[i].department} === {departmentselected} )
     return (
       <Flexbox
         name={dataarray[i].name}
         department={dataarray[i].department}
         number={dataarray[i].number}
+        address={dataarray[i].address}
+        id={dataarray[i].id}
       />
     );
   });
@@ -59,4 +63,4 @@ const FlexboxList = ({ dataarray }) => {
   );
 };
 
-export default FlexboxList;
+export default departmentflexboxlist;

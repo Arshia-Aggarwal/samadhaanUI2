@@ -1,18 +1,19 @@
 import React from "react";
-import "./Flexbox.css";
+import "./flexbox.css";
 import { dataarray } from "./dataarray";
 
-const Flexbox = ({ department, name, number, id }) => {
+const Flexbox = ({ department, name, number, id, address }) => {
   return (
-    <div className="complaint">
+    <div className="complaintcard">
       <div className="title">
-        <div class="container-fluid">
-          <div class="row">
-            <div class="col-sm">
+        <div className="container-fluid">
+          <div className="row">
+            <div className="col-sm">
               <h4>{name}</h4>
+              <h4 className="id">{id}</h4>
             </div>
-            <div class="col-sm">
-              <h4>ADDRESS</h4>
+            <div class="col-sm address">
+              <h4>{address}</h4>
             </div>
             <div class="col-sm ">
               <h4>{number}</h4>
@@ -22,27 +23,17 @@ const Flexbox = ({ department, name, number, id }) => {
       </div>
       <div class="container-fluid">
         <div class="row">
-          <div class="col-3 column">
+          <div class="col-3 sidecolumn">
             <h5>{department}</h5>
             <hr />
             <h5> Date</h5>
           </div>
           <div class="col">
             <div className="data">
-              <h6>
-                Complaint
-                <a href="https://www.instagram.com"> The file attachment:</a>
-              </h6>
+              <h6 className="complaint">Complaint</h6>
             </div>
             <div className="buttons">
-              <button
-                type="button"
-                class="btn btn-outline-secondary"
-                data-target="#collapseExample"
-                data-toggle="collapse"
-                aria-expanded="false"
-                aria-controls="collapseExample"
-              >
+              <button type="button" class="btn btn-outline-secondary">
                 Feedback
               </button>
               <button type="button" class="btn btn-outline-secondary">
@@ -54,12 +45,6 @@ const Flexbox = ({ department, name, number, id }) => {
               <button type="button" class="btn btn-outline-secondary">
                 Ignore
               </button>
-              <div class="collapse" id="collapseExample">
-                <div class="card card-body">
-                  ENTER FEEDBACK
-                  <input type="text" />
-                </div>
-              </div>
             </div>
           </div>
         </div>
