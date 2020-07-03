@@ -6,14 +6,14 @@ import { faList } from "@fortawesome/free-solid-svg-icons";
 import { faTimes } from "@fortawesome/free-solid-svg-icons";
 import { faCog } from "@fortawesome/free-solid-svg-icons";
 // --------------------------------------------------------
-import Flexbox from "./flexbox";
+import LandingComplaint from "./LandingComplaint";
 import "./flexboxlist.css";
 import { dataarray } from "./dataarray";
 
 const flexboxlist = ({ dataarray }) => {
   const array = dataarray.map((user, i) => {
     return (
-      <Flexbox
+      <LandingComplaint
         name={dataarray[i].name}
         department={dataarray[i].department}
         number={dataarray[i].number}
@@ -34,7 +34,7 @@ const flexboxlist = ({ dataarray }) => {
             <br />
             <hr />
             <div className="subpanel" style={{ color: "green" }}>
-              Processing{" "}
+              Processing
             </div>
             <FontAwesomeIcon
               className="fa fa-cog fa-spin fa-pulse fa-3x fa-fw"
@@ -43,13 +43,13 @@ const flexboxlist = ({ dataarray }) => {
             <br />
             <hr />
             <div className="subpanel" style={{ color: "#FFD700" }}>
-              Completed{" "}
+              Completed
             </div>
             <FontAwesomeIcon className="fa" icon={faCheck} />
             <br />
             <hr />
             <div className="subpanel" style={{ color: "red" }}>
-              Ignore{" "}
+              Ignore
             </div>
             <FontAwesomeIcon className="fa" icon={faTimes} />
             <br />

@@ -14,6 +14,7 @@ import { departmentselected } from "./departmentselected";
 const departmentflexboxlist = ({ dataarray, departmentselected }) => {
   const array = dataarray.map((user, i) => {
       if({dataarray[i].department} === {departmentselected} )
+   
     return (
       <Flexbox
         name={dataarray[i].name}
@@ -63,4 +64,4 @@ const departmentflexboxlist = ({ dataarray, departmentselected }) => {
   );
 };
 
-export default departmentflexboxlist;
+
